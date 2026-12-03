@@ -1,0 +1,13 @@
+{
+    "Email": "Correo Electrónico",
+    "Password": "Contraseña",
+    "Confirm Password": "Confirmar Contraseña",
+    "Remember me": "Recordar mi sesión",
+    "Log in": "Iniciar Sesión",
+    "Log Out": "Cerrar Sesión",
+    "Register": "Registrarse",
+    "Forgot your password?": "¿Olvidaste tu contraseña?",
+    "Already registered?": "¿Ya tienes cuenta?",
+    "Reset Password": "Restablecer Contraseña",
+    "Name": "Nombre"
+}
