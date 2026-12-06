@@ -98,13 +98,14 @@ class RecommendationService
             }
         }
 
-        // 2. Bootstrap desde historial persistente del usuario autenticado (likes, guardados, compras, comentarios, seguidos)
+        // 2. Bootstrap desde historial persistente del usuario autenticado (likes, guardados, compras, comentarios)
         if ($user) {
-            $followingIds = $user->following()->pluck('users.id')->map(fn ($id) => (int) $id)->all();
-            foreach ($followingIds as $fid) {
-                $addWeight($creators, $fid, 6.0);
-                $signalCount++;
-            }
+            // Sistema de seguir usuarios (Deshabilitado temporalmente)
+            // $followingIds = $user->following()->pluck('users.id')->map(fn ($id) => (int) $id)->all();
+            // foreach ($followingIds as $fid) {
+            //     $addWeight($creators, $fid, 6.0);
+            //     $signalCount++;
+            // }
 
             $likedProductIds = Like::where('user_id', $user->id)
                 ->where('likeable_type', Product::class)

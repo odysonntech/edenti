@@ -127,7 +127,7 @@
                         @endif
 
                     @else
-                        <!-- Botón Seguir / Dejar de Seguir Dinámico -->
+                        {{-- Botón Seguir / Dejar de Seguir Dinámico (Deshabilitado temporalmente)
                         @auth
                             <button 
                                 type="button" 
@@ -148,6 +148,7 @@
                                 <span>Seguir</span>
                             </a>
                         @endauth
+                        --}}
                     @endif
                 </div>
 
@@ -225,8 +226,9 @@
                     </span>
                 </div>
 
-                <!-- Métricas & Contadores (Seguidores, Siguiendo, Librerías, Ventas) -->
+                <!-- Métricas & Contadores (Librerías, Ventas) -->
                 <div class="pt-5 mt-4 border-t border-zinc-100 flex flex-wrap items-center gap-6 md:gap-10">
+                    {{-- Seguidores y Siguiendo (Deshabilitado temporalmente)
                     <!-- Seguidores -->
                     <div class="flex items-baseline gap-1.5">
                         <span id="followersCountText" class="text-xl font-black text-zinc-950">{{ $stats['followers_count'] }}</span>
@@ -238,6 +240,7 @@
                         <span class="text-xl font-black text-zinc-950">{{ $stats['following_count'] }}</span>
                         <span class="text-xs font-semibold text-zinc-400">Siguiendo</span>
                     </div>
+                    --}}
 
                     <!-- Librerías -->
                     <div class="flex items-baseline gap-1.5">
@@ -646,7 +649,7 @@ function closeVerificationModal() {
     if (modal) modal.style.display = 'none';
 }
 
-// Sistema Dinámico de Seguir / Dejar de Seguir
+/* Sistema Dinámico de Seguir / Dejar de Seguir (Deshabilitado temporalmente)
 function toggleFollow(btn) {
     const userId = btn.getAttribute('data-user-id');
     const token = document.querySelector('meta[name="csrf-token"]').getAttribute('content');
@@ -695,6 +698,7 @@ function toggleFollow(btn) {
         console.error('Error al seguir usuario:', err);
     });
 }
+*/
 
 // SCROLL INFINITO DE LIBRERÍAS (Intersection Observer)
 (function initInfiniteScroll() {

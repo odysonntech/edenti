@@ -319,7 +319,7 @@
         @php
             /** @var \App\Models\User $creator */
             $creator = $model;
-            $isFollowingCreator = $currentUser ? $currentUser->isFollowing($creator) : false;
+            // $isFollowingCreator = $currentUser ? $currentUser->isFollowing($creator) : false;
         @endphp
         <article
             x-data="{
@@ -376,6 +376,7 @@
                             <img src="{{ $creator->avatar_url }}" alt="{{ $creator->name }}" class="w-full h-full object-cover" loading="lazy">
                         </a>
 
+                        {{-- Botón Seguir / Siguiendo (Deshabilitado temporalmente)
                         @auth
                             @if($currentUser->id !== $creator->id)
                                 <button
@@ -412,6 +413,7 @@
                                 {{ __('Seguir') }}
                             </a>
                         @endauth
+                        --}}
                     </div>
 
                     <div>
@@ -450,7 +452,7 @@
             <div class="px-4 py-3 border-t border-zinc-100 flex items-center justify-between text-xs text-zinc-500">
                 <div class="flex items-center gap-3 font-semibold">
                     <span><strong class="text-zinc-900">{{ $creator->published_products_count }}</strong> {{ __('librerías') }}</span>
-                    <span><strong class="text-zinc-900">{{ $creator->followers_count }}</strong> {{ __('seguidores') }}</span>
+                    {{-- <span><strong class="text-zinc-900">{{ $creator->followers_count }}</strong> {{ __('seguidores') }}</span> --}}
                 </div>
                 <a href="{{ $creator->profile_url }}" class="font-bold text-[#6fae2b] hover:underline">
                     {{ __('Ver perfil →') }}

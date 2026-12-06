@@ -102,8 +102,8 @@ Route::middleware(['auth'])->group(function () {
     Route::get('/download/{product}', [PurchaseController::class, 'download'])->name('purchase.download');
     Route::get('/download/item/{item}', [PurchaseController::class, 'downloadItem'])->name('purchase.download-item');
 
-    // Feed de Siguiendo, Guardados, Me gusta y Comentarios en tiempo real
-    Route::get('/following', [MarketplaceController::class, 'following'])->name('marketplace.following');
+    // Feed de Siguiendo (Deshabilitado temporalmente), Guardados, Me gusta y Comentarios en tiempo real
+    // Route::get('/following', [MarketplaceController::class, 'following'])->name('marketplace.following');
     Route::get('/saved', [SavedProductController::class, 'index'])->name('saved.index');
     Route::post('/products/{product}/like', [LikeController::class, 'toggleProduct'])->name('products.like');
     Route::post('/items/{item}/like', [LikeController::class, 'toggleItem'])->name('items.like');
@@ -122,8 +122,8 @@ Route::middleware(['auth'])->group(function () {
     Route::post('/notifications/{notification}/read', [NotificationController::class, 'markAsRead'])->name('notifications.read');
     Route::get('/api/notifications/unread-count', [NotificationController::class, 'unreadCount'])->name('notifications.unread-count');
 
-    // Acciones de Perfil Social: Seguir, Actualizar Perfil Completo, Solicitar Verificación
-    Route::post('/user/{user}/follow', [UserProfileController::class, 'toggleFollow'])->name('user.follow');
+    // Acciones de Perfil Social: Seguir (Deshabilitado temporalmente), Actualizar Perfil Completo, Solicitar Verificación
+    // Route::post('/user/{user}/follow', [UserProfileController::class, 'toggleFollow'])->name('user.follow');
     Route::post('/profile/update-full', [UserProfileController::class, 'update'])->name('user.profile.update');
     Route::post('/profile/request-verification', [UserProfileController::class, 'requestVerification'])->name('user.verification.request');
 

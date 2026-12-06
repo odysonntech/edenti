@@ -223,10 +223,12 @@
                                 <span>{{ __('Trends') }}</span>
                             </a>
                             @auth
+                                {{-- Seguir usuarios (Deshabilitado temporalmente)
                                 <a href="{{ route('marketplace.following') }}" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl font-semibold text-sm transition-all {{ request()->routeIs('marketplace.following') ? 'bg-[#8be836] text-zinc-950 font-black' : 'text-zinc-600 hover:bg-zinc-100' }}">
                                     <i data-lucide="users" class="w-5 h-5"></i>
                                     <span>{{ __('Siguiendo') }}</span>
                                 </a>
+                                --}}
                                 <a href="{{ route('saved.index') }}" class="flex items-center gap-3 px-3 py-2.5 rounded-2xl font-semibold text-sm transition-all {{ request()->routeIs('saved.*') ? 'bg-[#8be836] text-zinc-950 font-black' : 'text-zinc-600 hover:bg-zinc-100' }}">
                                     <i data-lucide="bookmark" class="w-5 h-5"></i>
                                     <span>{{ __('Guardados') }}</span>

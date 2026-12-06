@@ -33,7 +33,7 @@
     <!-- Columna Central: Seguidos + Hero + Sounds + Image Gallery -->
     <div class="xl:col-span-9 space-y-6">
 
-        <!-- Carrusel Superior de Creadores Seguidos (sin card, con "Ver feed →" en esquina inferior derecha) -->
+        {{-- Carrusel Superior de Creadores Seguidos (Deshabilitado temporalmente)
         @auth
             @if(isset($followedCreators) && $followedCreators->isNotEmpty())
                 <div class="space-y-1">
@@ -49,6 +49,7 @@
                 </div>
             @endif
         @endauth
+        --}}
 
         <!-- Banner Hero: Carrusel de las últimas 5 librerías cargadas -->
         @if($heroProducts->isNotEmpty())

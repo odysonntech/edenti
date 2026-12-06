@@ -74,9 +74,11 @@ class MarketplaceController extends Controller
             ->take(6)
             ->get();
 
-        $followedCreators = auth()->check()
-            ? $this->followedCreatorsFor(auth()->user())
-            : collect();
+        // Carrusel de seguidos en Home (Deshabilitado temporalmente)
+        // $followedCreators = auth()->check()
+        //     ? $this->followedCreatorsFor(auth()->user())
+        //     : collect();
+        $followedCreators = collect();
 
         $feedFilters = [
             'type' => (string) $request->query('type', 'all'),

@@ -66,11 +66,13 @@
                         <span class="font-black text-zinc-900">{{ $creator->products_count ?? $creator->products()->count() }}</span>
                         <span class="text-zinc-400 text-[10px] block">Librerías</span>
                     </div>
+                    {{-- Seguidores (Deshabilitado temporalmente)
                     <div class="w-px h-5 bg-zinc-200"></div>
                     <div>
                         <span class="font-black text-zinc-900">{{ $creator->followers_count ?? $creator->followers()->count() }}</span>
                         <span class="text-zinc-400 text-[10px] block">Seguidores</span>
                     </div>
+                    --}}
                 </div>
 
                 <a 
